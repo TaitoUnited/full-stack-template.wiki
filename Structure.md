@@ -1,5 +1,3 @@
-> This section provides some common guidelines only. Project specific conventions are defined in [PROJECT.md](PROJECT.md).
-
 An application should be divided in loosely coupled highly cohesive parts by using a modular directory structure. Some benefits of this kind of structure:
 
 * When making a change, it's easier to see how widely the change might affect the application.
