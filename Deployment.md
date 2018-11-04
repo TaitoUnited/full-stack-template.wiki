@@ -1,3 +1,5 @@
+> TODO: Move to taito-cli tutorial?
+
 # Advanced features
 
 > Some of the advanced operations might require admin credentials (e.g. staging/canary/production operations). If you don't have an admin account, ask devops personnel to execute the operation for you.
