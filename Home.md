@@ -67,6 +67,19 @@ Table of contents:
 
 > TODO: Project-specific conventions. E.g.: Git commit message conventions, naming conventions, pull request conventions, etc.
 
+We are using [Taito version control conventions](https://taitounited.github.io/taito-cli/tutorial/03-version-control) for commit messages.
+
+Pull requests should be reviewed by at least one other developer before merging, ideally by the main developer. The developer who created the pull request should merge it once it has been approved.
+
+Each pull request should come with:
+
+- A description of the changes
+- Photos or videos of the changes (if useful)
+- A link to the issue it is related to (if any)
+- A link to the design (if any)
+- Documentation changes related to the changes (if any)
+- Tests related to the changes (if any)
+
 ## Compliance
 
 > TODO: List the compliance requirements if applicable. E.g.: GDPR, PCI DSS, etc.
