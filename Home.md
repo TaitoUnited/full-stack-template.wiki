@@ -57,7 +57,7 @@ Table of contents:
 
 ## Preferred communication channels
 
-> TODO: List the preffered communication channels here (e.g. Slack, Teams, email, phone, etc.).
+> TODO: List the preferred communication channels here (e.g. Slack, Teams, email, phone, etc.).
 
 ## Responsibilities
 
@@ -65,15 +65,11 @@ Table of contents:
 
 ## Conventions
 
-> TODO: Project specific conventions.
-
-> Note: Which conventions to list here?
+> TODO: Project-specific conventions. E.g.: Git commit message conventions, naming conventions, pull request conventions, etc.
 
 ## Compliance
 
-> TODO: List the compliance requirements.
-
-> Note: Which compliance requirements to list here?
+> TODO: List the compliance requirements if applicable. E.g.: GDPR, PCI DSS, etc.
 
 ## Application walkthrough
 
